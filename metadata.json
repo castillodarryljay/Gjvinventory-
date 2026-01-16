@@ -1,0 +1,7 @@
+{
+  "name": "Market Inventory Mate",
+  "description": "A simple, offline-first inventory management app designed for market vendors. Features daily tracking, category management, and Excel export.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
